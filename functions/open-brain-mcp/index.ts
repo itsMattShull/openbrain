@@ -89,10 +89,13 @@ server.registerTool(
   },
   async ({ query, limit, threshold }) => {
     try {
+      const effectiveThreshold = query.split(" ").length < 4
+        ? Math.min(threshold, 0.3)
+        : threshold;
       const qEmb = await getEmbedding(query);
       const { data, error } = await supabase.rpc("match_thoughts", {
         query_embedding: qEmb,
-        match_threshold: threshold,
+        match_threshold: effectiveThreshold,
         match_count: limit,
         filter: {},
       });
