@@ -1,6 +1,6 @@
 # Supabase Open Brain MCP & Ingestion
 
-This repository contains edge functions designed to run on Supabase, serving as the backend for a personal "Open Brain" knowledge base. It allows you to capture thoughts directly through Discord slash commands and interact with those captured thoughts via a Model Context Protocol (MCP) server that can be integrated with various AI clients.
+This repository contains edge functions designed to run on Supabase, serving as the backend for a personal "Open Brain" knowledge base. It allows you to capture thoughts directly through Discord slash commands and interact with those captured thoughts via a Model Context Protocol (MCP) server that can be integrated with various AI clients. From Nate Jone's "Open Brain" concept.
 
 ## Features
 
